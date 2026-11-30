@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0041-first-missing-positive) |
 | [0349-intersection-of-two-arrays](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0645-set-mismatch) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1436-destination-city](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/1436-destination-city) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0414-third-maximum-number) |
 | [0645-set-mismatch](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0387-first-unique-character-in-a-string](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0389-find-the-difference) |
 | [0657-robot-return-to-origin](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0709-to-lower-case) |
 | [1436-destination-city](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/1436-destination-city) |
@@ -214,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0231-power-of-two) |
+| [0389-find-the-difference](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0645-set-mismatch) |
 | [1486-xor-operation-in-an-array](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/1486-xor-operation-in-an-array) |
 ## Queue
