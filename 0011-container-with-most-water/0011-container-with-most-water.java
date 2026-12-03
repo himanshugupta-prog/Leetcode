@@ -1,26 +1,20 @@
 class Solution {
-    public int maxArea(int[] height) {
-        int low = 0;
-        int high = height.length - 1;
-        int max = 0;
-        
-        while (low < high) {
-            
-            int width = high - low;
-            int currentHeight = Math.min(height[low], height[high]);
-            int result = width * currentHeight;
-            
-           
-            max = Math.max(max, result);
-            
-            
-            if (height[low] < height[high]) {
-                low++;
-            } else {
-                high--;
+    public int maxArea(int[] heights) {
+        int start = 0;
+        int end = heights.length-1;
+        int max_area = 0;
+        while(start<end){
+            int width = end - start;
+            int height = Math.min(heights[start],heights[end]);
+            int curr_area = width * height;
+            max_area = Math.max(max_area,curr_area);
+            if(heights[start]<heights[end]){
+                start++;
+            }
+            else{
+                end--;
             }
         }
-        
-        return max;
+        return max_area;
     }
 }
