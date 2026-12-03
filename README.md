@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0414-third-maximum-number) |
 | [0645-set-mismatch](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0682-baseball-game) |
+| [0724-find-pivot-index](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0724-find-pivot-index) |
 | [0877-stone-game](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/1051-height-checker) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0724-find-pivot-index](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0724-find-pivot-index) |
 | [1732-find-the-highest-altitude](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/1732-find-the-highest-altitude) |
 ## Counting
 |  |
