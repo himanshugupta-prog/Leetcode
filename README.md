@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0507-perfect-number) |
+| [0728-self-dividing-numbers](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0728-self-dividing-numbers) |
 | [0877-stone-game](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
