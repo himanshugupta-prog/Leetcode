@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0189-rotate-array) |
+| [0223-rectangle-area](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0319-bulb-switcher) |
@@ -322,4 +323,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+## Geometry
+|  |
+| ------- |
+| [0223-rectangle-area](https://github.com/iamhimanshugupta-prog/Leetcode/tree/master/0223-rectangle-area) |
 <!---LeetCode Topics End-->
